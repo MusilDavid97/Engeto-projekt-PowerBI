@@ -10,3 +10,10 @@ Výsledný report obsahuje čtyři stránky:
 - **Okruhy** - přehled závodních okruhů, vítězů a průměrných startovních pozic vítězů
 
 Jednotlivé stránky obsahují interaktivní filtry, které umožňují zobrazovat výsledky podle vybraných sezón, jezdců a okruhů.
+
+## Použité výpočty
+V projektu jsem pomocí DAX vytvořil vlastní míry pro výpočet počtu jezdců, vítězství, vítězů a pódiových umístění.
+
+Dále jsem vytvořil dva kalkulované sloupce:
+- **Posun pozic** - rozdíl mezi startovní a cílovou pozicí jedzce
+- **Kategorie výsledku** - rozdělení výsledků na vítězství, pódia a ostatní umístění
