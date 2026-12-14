@@ -3,9 +3,9 @@ Zdravím, mé jméno je David Musil a tohle je můj Power BI projekt pro získá
 
 ## Obsah projektu
 Výsledný report obsahuje čtyři stránky:
-- Úvod - úvodní stránka s možností přechodu do reportu
-- Dashboard - celkový přehled závodů, jezdců, získaných bodů a vítězství
-- Jezdci - podrobnější analýza výsledků jezdců, jejich startovních a cílových pozic
-- Okruhy - přehled závodních okruhů, vítězů a průměrných startovních pozic vítězů
+- **Úvod** - úvodní stránka s možností přechodu do reportu
+- **Dashboard** - celkový přehled závodů, jezdců, získaných bodů a vítězství
+- **Jezdci** - podrobnější analýza výsledků jezdců, jejich startovních a cílových pozic
+- **Okruhy** - přehled závodních okruhů, vítězů a průměrných startovních pozic vítězů
 
 Jednotlivé stránky obsahují interaktivní filtry, které umožňují zobrazovat výsledky podle vybraných sezón, jezdců a okruhů.
