@@ -17,3 +17,9 @@ V projektu jsem pomocí DAX vytvořil vlastní míry pro výpočet počtu jezdc�
 Dále jsem vytvořil dva kalkulované sloupce:
 - **Posun pozic** - rozdíl mezi startovní a cílovou pozicí jezdce
 - **Kategorie výsledku** - rozdělení výsledků na vítězství, pódia a ostatní umístění
+
+## Použité prvky Power BI
+- Propojení tří datových tabulek (Jezdci, Výsledky, Závody)
+- Využití různých typů vizualizací, například grafů, tabulek, matic a karet
+- Interaktivní filtrování pomocí slicerů
+- Navigace mezi jednotlivými stránkami pomocí tlačítek
