@@ -15,5 +15,5 @@ Jednotlivé stránky obsahují interaktivní filtry, které umožňují zobrazov
 V projektu jsem pomocí DAX vytvořil vlastní míry pro výpočet počtu jezdců, závodů, vítězství, vítězů a pódiových umístění.
 
 Dále jsem vytvořil dva kalkulované sloupce:
-- **Posun pozic** - rozdíl mezi startovní a cílovou pozicí jedzce
+- **Posun pozic** - rozdíl mezi startovní a cílovou pozicí jezdce
 - **Kategorie výsledku** - rozdělení výsledků na vítězství, pódia a ostatní umístění
